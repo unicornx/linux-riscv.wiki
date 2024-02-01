@@ -1,3 +1,3 @@
 Welcome to the linux-riscv wiki!
 
-[Sub](./sub-page.md)
+[Sub](./sub-page.html)
